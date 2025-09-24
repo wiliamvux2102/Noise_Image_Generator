@@ -1,0 +1,26 @@
+
+---
+
+## 📄 `.gitignore`
+
+```gitignore
+# Bỏ qua file cache của Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Bỏ qua file log
+*.log
+
+# Bỏ qua file môi trường ảo (nếu có)
+.venv/
+env/
+venv/
+
+# Bỏ qua Jupyter notebook checkpoint
+.ipynb_checkpoints/
+
+# Bỏ qua file hệ điều hành
+.DS_Store
+Thumbs.db
